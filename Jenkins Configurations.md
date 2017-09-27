@@ -4,11 +4,11 @@
 linux/mac: ~/jenkins_home)
 2. Open the file "initialAdminPassword" and copy the String in it.
 3. Paste the string with the password in the input field of jenkins and click "next".
+4. At the first start of jenkins choose the option "Install default plugins".
 
-## Install SonarQube plugin
-1. At the first start of jenkins choose the option "Install default plugins".
-2. In the left menu of Jenkins choose "Manage Jenkins" and then "Manage Plugins".
-3. In the top bar click on "Available" and then search for "SonarQube Scanner for Jenkins".
+## Install SonarQube plugin 
+1. In the left menu of Jenkins choose "Manage Jenkins" and then "Manage Plugins".
+2. In the top bar click on "Available" and then search for "SonarQube Scanner for Jenkins".
 
 ## Configure JDK
 1. In the left menu of Jenkins choose "Manage Jenkins" and then "Global Tool Configuration".
