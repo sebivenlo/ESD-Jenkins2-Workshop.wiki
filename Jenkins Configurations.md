@@ -9,6 +9,12 @@ linux/mac: ~/jenkins_home)
 ## Install SonarQube plugin 
 1. In the left menu of Jenkins choose "Manage Jenkins" and then "Manage Plugins".
 2. In the top bar click on "Available" and then search for "SonarQube Scanner for Jenkins".
+3. Click on the "Install without restart" Button at the left bottem on the page.
+4. Check the field "Restart Jenkins when installation is complete and no jobs are running".
+5. In some cases it could happen that the browser window is not loaded, then please make a manual reload.
+6. Sign now in with your username and password or in the case you did not create that with the initial admin 
+password stored in the file "docker_home/secrets/initialAdminPassword" in your jenkins home folder 
+(Windows: <HOMEPATH>\jenkins_home, Liunx/Mac: ~/jenkins_home)
 
 ## Configure JDK
 1. In the left menu of Jenkins choose "Manage Jenkins" and then "Global Tool Configuration".
