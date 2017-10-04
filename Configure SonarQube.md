@@ -6,7 +6,7 @@
 5. Select a name for the token and click on "Generate".
 6. Copy the token and save it somewehere on your machine, we will need it later in Jenkins.
 7. Next choose "Java" as your language and "Maven" as your build tool.
-8. (Click on button)
+8. Click on the "Finish this tutorial" button at the bottom of the page. 
 
 ## Configure SonarQube Server in Jenkins
 1. In the left menu of Jenkins choose "Manage Jenkins" and then "Configure System".
