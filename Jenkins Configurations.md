@@ -29,3 +29,5 @@ password stored in the file "docker_home/secrets/initialAdminPassword" in your j
 2. In section "Maven" click on the button "Add Maven".
 3. Write a nanme in the "Name" field and leaf the rest as it is.
 4. Click on the "Save" Button at the bottom of the page.
+
+Nest step [Configure SonarQube](https://github.com/sebivenlo/ESD-Docker-Workshop/wiki/Configure-SonarQube).
