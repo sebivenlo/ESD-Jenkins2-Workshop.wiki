@@ -27,5 +27,5 @@ password stored in the file "docker_home/secrets/initialAdminPassword" in your j
 ## Configure Maven
 1. In the left menu of Jenkins choose "Manage Jenkins" and then "Global Tool Configuration".
 2. In section "Maven" click on the button "Add Maven".
-3. Write a nanme in the "Name" field and leaf the rest as it is.
+3. Write "default" in the "Name" field and leaf the rest as it is.
 4. Click on the "Save" Button at the bottom of the page.
