@@ -1,4 +1,5 @@
 1. [Installation](Installation)
-2. [Jenkins Configuration](https://github.com/sebivenlo/ESD-Docker-Workshop/wiki/Jenkins-Configurations)
-3. [Configure SonarQube](https://github.com/sebivenlo/ESD-Docker-Workshop/wiki/Configure-SonarQube)
-4. [Create your first Jenkins item](https://github.com/sebivenlo/ESD-Docker-Workshop/wiki/Create-your-first-Jenkins-Item)
+2. [Jenkins Configuration](Jenkins-Configurations)
+3. [Configure SonarQube](Configure-SonarQube)
+4. [Create your first Jenkins item](Create-your-first-Jenkins-Item)
+5. [Create your second Jenkins item and deploy a webapplication](Create-your-second-Jenkins-Item)
