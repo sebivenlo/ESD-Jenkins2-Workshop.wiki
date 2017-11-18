@@ -20,7 +20,7 @@
 9. For "Maven Version" select "Default" from the dropdonw menu again.
 10. In the inuput filed "Goals" type "deploy".
 11. Cick on the "Advanced" button and for "POM" type "webshop/pom.xml".
->Normally it is not neccessary to specify the POM location but in this example the POM file is not in the root directory of the Repository.
+>Normally it is not neccessary to specify the POM location but in this example the POM files are not in the root directory of the repository.
 
 12. In section "Post-build Actions" click on "Add post-build action" and select "Deploy war/ear to a container".
 13. In the input field "WAR/EAR files" type "webshop/target/*.war".
