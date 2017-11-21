@@ -6,5 +6,5 @@
 4. In the folder execute `docker-compose up -d`.
 5. Execute `docker ps` in your terminal and if you see three containers with the names "jenkins", "sonarqube" and "glassfish" you good to go.
 
-Next step [Configuration of Jenkins](https://github.com/sebivenlo/ESD-Docker-Workshop/wiki/Jenkins-Configurations)
+Next step [Configuration of Jenkins](Jenkins-Configurations)
  
