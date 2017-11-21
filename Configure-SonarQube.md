@@ -3,7 +3,7 @@
 3. Use user="admin" and password="admin" to log in.
 4. A popup menu opens in which SonarQube wants to generate an Access Token.
 5. Select a name for the token and click on "Generate".
-6. Copy the token and save it somewehere on your machine, we will need it later in Jenkins.
+6. Copy the token and save it somewehere on your machine, we will need it later in Jenkins and click on "Continue".
 7. Next choose "Java" as your language and "Maven" as your build tool.
 8. Click on the "Finish this tutorial" button at the bottom of the page. 
 
