@@ -30,7 +30,7 @@
 19. Click on the "Save" Button at the bottom of the page.                   
 
 ## Run the item
-1. In the left menu of Jenkins choose in your Project "Webshop" click on "Build Now".
+1. In the left menu of Jenkins in your Project "Webshop" click on "Build Now".
 2. in the Build History list click on the number of the latest build.
 3. Now in the new window click on "Console Output" in the left menu of Jenkins to see the output of your new item.
 
