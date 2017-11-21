@@ -1,4 +1,3 @@
-# Configure SonarQube
 1. Go to http://localhost:9000 on linux/mac or http://192.168.178.99.100:9000 on Windows.
 2. In the top menu bar on the right side click on "Log in".
 3. Use user="admin" and password="admin" to log in.
