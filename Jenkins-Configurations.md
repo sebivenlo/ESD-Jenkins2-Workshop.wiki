@@ -1,5 +1,5 @@
 # Access Jenkins
-Open your browser and point to http://localhost:8080 or http://192.168.99.100:8080. 
+Open your browser and point to http://localhost:8080 or http://192.168.99.100:8080 if you use Docker Toolbox. 
 
 ## Install SonarQube and Deployment plugin
 1. In the left menu of Jenkins choose "Manage Jenkins" and then "Manage Plugins".
