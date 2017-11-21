@@ -9,12 +9,14 @@
 2. Under "Repository URL" fill in <https://github.com/sebivenlo/ESD-Docker-Workshop.git>.
 3. In section "Build Environment" select "Delete Workspace before build starts".
 4. In section "Build" click on "Add build step" and select "Invoke top-level Maven targets".
-5. For "Maven Version" select "default" from the dropdonw menu.
+5. For "Maven Version" select "default" from the dropdown menu.
 6. In the inuput filed "Goals" type "test".
 7. Add a second build step with "Add build step" and select "Execute SonarQube Scanner".
-8. The only field which have to be filled is "Path to project properties" with the value "./PubExample/sonar-project.properties". This file is tored at the top of the Example Repository and is responsible for the configuratio of a SonarQube project.
+8. The only field which have to be filled is "Path to project properties" with the value "./sonar-project.properties". 
+>This file is tored at the top of the Example Repository and is responsible for the configuratio of a SonarQube project.
+
 9. In section "Post-build Actions" click on "Add post-build action" and select "Publish JUnit test report result".
-10. In "Test report XMLs" write "PubExample/target/surefire-reports/*.xml".
+10. In "Test report XMLs" write "**/target/surefire-reports/*.xml".
 11. Click on the "Save" Button at the bottom of the page.                   
 
 ## Run the item
@@ -28,8 +30,9 @@
 ## See the test results on SonarQube
 1. Go to http://localhost:9000 on linux/mac or http://192.168.178.99.100:9000 on Windows.
 2. In the top menu bar on the right side click on "Log in".
-3. Log in?
+3. Log in as admin, if you created an admin user
 4. On the window you find in the center now a list item with the name "Jenkins 2 pubExample". Click on it.
 5. Now you can look inside several aspects of the standard codequality defined by the default Java rules from SonarQube. By clicking on some aspects you get more information about the issue. Just take a look around.
+> Questions: Are all comments from SonarQube useful? Are there some rules you say "I would do tat different"?
 
 Next step [Create your second Jenkins item](Create-your-second-Jenkins-Item-and-deploy-a-webapplication).
