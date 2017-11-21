@@ -5,10 +5,9 @@ Try to rebuild the Jenkins test project, but this time with Pipelines. You can u
 >Du kannst SonarQube rauslassen es funktioniert nur manchmal in Pielines.
 
 Here is an example solution but try it yourself first.
-<details open>
+<details>
 <summary>Testing Pipeline</summary>
-<br>
-````groovy
+```
 node {
     def mvnHome
     stage('Preparation') {
@@ -29,4 +28,4 @@ node {
         junit 'target/surefire-reports/*.xml'
     }
 }
-````
+```
