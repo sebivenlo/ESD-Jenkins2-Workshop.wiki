@@ -5,27 +5,6 @@ Try to rebuild the Jenkins test project, but this time with Pipelines. You can u
 >You can let SonarQube out it only works sometimes in Pielines.
 
 Here is an example solution but try it yourself first.
-<details>
-<summary>Testing Pipeline</summary>
-```
-node {
-    def mvnHome
-    stage('Preparation') {
-        // Get the repository
-        git 'https://github.com/sebivenlo/Jenkins-Workshop-PubExample.git'
-        mvnHome = tool 'Default'
-    }
-    stage('Build') {
-        withMaven(
-            maven: 'Default',
-            mavenLocalRepo: '.repository') {
-                // Run the maven test
-                sh 'mvn test'
-            }
-    }
-    stage('Results') {
-        // Publish the results
-        junit 'target/surefire-reports/*.xml'
-    }
-}
-```
+
+[Testing example](Pipeline-testing-example)
+
