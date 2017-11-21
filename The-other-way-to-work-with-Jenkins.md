@@ -2,7 +2,7 @@
 
 Try to rebuild the Jenkins test project, but this time with Pipelines. You can use the Jenkins Documentaton about Pipelines [here](https://jenkins.io/doc/book/pipeline/). There are two types of Pipelines the Declarative Pipeline or the Scripted Pipeline use one of them to get the job done.
 
->You can let SonarQube out it only works sometimes in Pielines.
+>You can let SonarQube out it only works sometimes in Pipelines.
 
 Here is an example solution but try it yourself first.
 
