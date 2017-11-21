@@ -30,4 +30,4 @@ password stored in the file "docker_home/secrets/initialAdminPassword" in your j
 3. Write "Default" in the "Name" field and leaf the rest as it is.
 4. Click on the "Save" Button at the bottom of the page.
 
-Nest step [Configure SonarQube](https://github.com/sebivenlo/ESD-Docker-Workshop/wiki/Configure-SonarQube).
+Nest step [Configure SonarQube](Configure-SonarQube).

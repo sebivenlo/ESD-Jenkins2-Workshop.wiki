@@ -22,5 +22,5 @@
 4. Select a name for the Scanner.
 5. Click on the "Save" Button at the bottom of the page.  
 
-Next step [Create your first Jenkins item](https://github.com/sebivenlo/ESD-Docker-Workshop/wiki/Create-your-first-Jenkins-Item).
+Next step [Create your first Jenkins item](Create-your-first-Jenkins-Item).
 

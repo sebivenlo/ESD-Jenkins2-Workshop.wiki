@@ -27,8 +27,8 @@
 14. In "Context path" type "webshop".
 15. Click on "Add Container" and select <Server>.
 16. In the new window under "Containers" add authentification data for the container with a click on "Add" and select "Jenkins".
-17. In the popup window that oppens type in the field "Username" <user> and in the field "Password" <password>. Finally click the "Add" button.
-18. For <container> home type "http://<server>:8080".
+17. In the popup window that oppens type in the field "Username" admin and in the field "Password" admin. Finally click the "Add" button.
+18. For "GlassFish home" type "http://glassfish:8080".
 19. Click on the "Save" Button at the bottom of the page.                   
 
 ## Run the item
@@ -38,3 +38,5 @@
 
 ## Access the webapplication
 Go to http://localhost:8080/webshop for linux/mac and http://192.168.99.100:8080/webshop for windows to play with your deployed webapplication.
+
+Next step [Try Jenkins Pipelines](Pipelines).
