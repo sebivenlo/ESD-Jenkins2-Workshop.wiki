@@ -1,5 +1,3 @@
-# Deployment of the environment
-
 1. Clone the repository to your local machine.
 2. Depending on your system go to the cloned repository in the folder "windows" or "linux/mac".
 3. Create a folder with the name "jenkins_home" in your home directory.
