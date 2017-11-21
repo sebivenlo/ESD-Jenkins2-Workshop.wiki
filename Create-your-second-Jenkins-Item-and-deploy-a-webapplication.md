@@ -1,5 +1,3 @@
-# Create your second Jenkins Item and deploy a webapplication
-
 ## Creation of the item
 1. In the left menu of Jenkins choose "New Item".
 2. Give the item the name "Webshop".
