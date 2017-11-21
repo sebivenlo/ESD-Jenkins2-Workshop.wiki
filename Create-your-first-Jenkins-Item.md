@@ -1,5 +1,3 @@
-# Create your first Jenkins Item
-
 ## Creation of the item
 1. In the left menu of Jenkins choose "New Item".
 2. Choose a name for the new Item.
