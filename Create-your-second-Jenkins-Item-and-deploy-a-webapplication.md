@@ -35,6 +35,6 @@
 3. Now in the new window click on "Console Output" in the left menu of Jenkins to see the output of your new item.
 
 ## Access the webapplication
-Go to http://localhost:8080/webshop for linux/mac and http://192.168.99.100:8080/webshop for windows to play with your deployed webapplication.
+Go to http://localhost:8080/webshop or http://192.168.99.100:8080/webshop if you use Docker Toolbox to play with your deployed webapplication.
 
 Next step [Try Jenkins Pipelines](The-other-way-to-work-with-Jenkins).
