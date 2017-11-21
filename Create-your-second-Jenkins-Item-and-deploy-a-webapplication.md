@@ -37,4 +37,4 @@
 ## Access the webapplication
 Go to http://localhost:8080/webshop for linux/mac and http://192.168.99.100:8080/webshop for windows to play with your deployed webapplication.
 
-Next step [Try Jenkins Pipelines](Pipelines).
+Next step [Try Jenkins Pipelines](The-other-way-to-work-with-Jenkins).
