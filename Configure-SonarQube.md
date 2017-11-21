@@ -1,4 +1,4 @@
-1. Go to http://localhost:9000 (http://192.168.178.99.100:9000 if you use Docker Toolbox).
+1. Go to http://localhost:9000 or http://192.168.178.99.100:9000 if you use Docker Toolbox.
 2. In the top menu bar on the right side click on "Log in".
 3. Use user="admin" and password="admin" to log in.
 4. A popup menu opens in which SonarQube wants to generate an Access Token.
