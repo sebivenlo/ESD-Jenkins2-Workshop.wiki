@@ -25,7 +25,7 @@
 14. In "Context path" type "webshop".
 15. Click on "Add Container" and select "GlassFish 3.x".
 16. In the new window under "Containers" add authentification data for the container with a click on "Add" and select "Jenkins".
-17. In the popup window that oppens type in the field "Username" admin and in the field "Password" admin. Finally click the "Add" button.
+17. In the popup window that oppens type in the field "Username" admin and in the field "Password" admin. Finally click the "Add" button and select your credentials.
 18. For "GlassFish home" type "http://glassfish:8080".
 19. Click on the "Save" Button at the bottom of the page.                   
 
