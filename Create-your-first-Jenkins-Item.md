@@ -31,7 +31,7 @@
 1. Go to http://localhost:9000 or http://192.168.178.99.100:9000 if you use Docker Toolbox.
 2. In the top menu bar on the right side click on "Log in".
 3. Log in as admin, if you created an admin user
-4. On the window you find in the center now a list item with the name "Jenkins 2 pubExample". Click on it.
+4. On the window you find in the center now a list item with the name similar to "Jenkins 2 Example". Click on it.
 5. Now you can look inside several aspects of the standard codequality defined by the default Java rules from SonarQube. By clicking on some aspects you get more information about the issue. Just take a look around.
 > Questions: Are all comments from SonarQube useful? Are there some rules you say "I would do tat different"?
 
