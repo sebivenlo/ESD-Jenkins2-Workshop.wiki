@@ -28,7 +28,7 @@
 6. On this page you get additional information about all tests runned during the build.
 
 ## See the test results on SonarQube
-1. Go to http://localhost:9000 or http://192.168.178.99.100:9000 if you use Docker Toolbox.
+1. Go to http://localhost:9000 or http://192.168.99.100:9000 if you use Docker Toolbox.
 2. In the top menu bar on the right side click on "Log in".
 3. Log in as admin, if you created an admin user
 4. On the window you find in the center now a list item with the name similar to "Jenkins 2 Example". Click on it.
