@@ -16,7 +16,7 @@
 7. Cick on the "Advanced" button and for "POM" type "model/pom.xml". 
 8. Add a second build step with "Add build step" and select "Invoke top-level Maven targets" again.
 9. For "Maven Version" select "Default" from the dropdown menu again.
-10. In the inuput field "Goals" type "deploy".
+10. In the inuput field "Goals" type "package".
 11. Cick on the "Advanced" button and for "POM" type "webshop/pom.xml".
 >Normally it is not neccessary to specify the POM location but in this example the POM files are not in the root directory of the repository.
 
