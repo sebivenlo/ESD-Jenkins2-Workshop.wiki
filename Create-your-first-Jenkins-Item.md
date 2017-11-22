@@ -13,7 +13,7 @@
 6. In the inuput filed "Goals" type "test".
 7. Add a second build step with "Add build step" and select "Execute SonarQube Scanner".
 8. The only field which have to be filled is "Path to project properties" with the value "./sonar-project.properties". 
->This file is tored at the top of the Example Repository and is responsible for the configuratio of a SonarQube project.
+>This file is stored at the top of the Example Repository and is responsible for the configuratio of a SonarQube project.
 
 9. In section "Post-build Actions" click on "Add post-build action" and select "Publish JUnit test report result".
 10. In "Test report XMLs" write "**/target/surefire-reports/*.xml".
