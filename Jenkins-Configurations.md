@@ -21,4 +21,10 @@ Open your browser and point to http://localhost:8081 or http://192.168.99.100:80
 2. Write "default" in the "Name" field and leaf the rest as it is.
 3. Click on the "Save" Button at the bottom of the page.
 
+## Configure Executors
+1. In the left menu of Jenkins choose "Manage Jenkins" and then "Manage Nodes".
+2. In the row with the label "Master" click on the cog wheel. There should pop up a notification with "Configure".
+3. Add in the section "# of executors" a "1".
+4. Click on the "Save" Button at the bottom of the view.
+
 Nest step [Configure SonarQube](Configure-SonarQube).
