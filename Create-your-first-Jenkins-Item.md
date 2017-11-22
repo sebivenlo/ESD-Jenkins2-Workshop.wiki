@@ -6,7 +6,7 @@
 
 ## Configuration of the item
 1. In section "Source Code Management" select "Git".
-2. Under "Repository URL" fill in <https://github.com/sebivenlo/ESD-Docker-Workshop.git>.
+2. Under "Repository URL" fill in <https://github.com/sebivenlo/Jenkins-Workshop-PubExample.git>.
 3. In section "Build Environment" select "Delete Workspace before build starts".
 4. In section "Build" click on "Add build step" and select "Invoke top-level Maven targets".
 5. For "Maven Version" select "default" from the dropdown menu.
