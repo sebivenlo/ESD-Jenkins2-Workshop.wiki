@@ -18,7 +18,7 @@ Open your browser and point to http://localhost:8081 or http://192.168.99.100:80
 
 ## Configure Maven
 1. In section "Maven" click on the button "Add Maven".
-2. Write "Default" in the "Name" field and leaf the rest as it is.
+2. Write "default" in the "Name" field and leaf the rest as it is.
 3. Click on the "Save" Button at the bottom of the page.
 
 Nest step [Configure SonarQube](Configure-SonarQube).
