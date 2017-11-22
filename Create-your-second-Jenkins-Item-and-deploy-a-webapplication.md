@@ -9,7 +9,7 @@
 2. Under "Repository URL" fill in "https://github.com/sebivenlo/Jenkins-Workshop-ExampleWebapplication.git".
 3. In section "Build Environment" select "Delete Workspace before build starts".
 4. In section "Build" click on "Add build step" and select "Invoke top-level Maven targets".
-5. For "Maven Version" select "Default" from the dropdown menu.
+5. For "Maven Version" select "default" from the dropdown menu.
 6. In the inuput field "Goals" type "install".
 >With the goal "install" we install the model jar in the Maven Repository of the Jenkins instance. We need this jar file in the next build step.
 
