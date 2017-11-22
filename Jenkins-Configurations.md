@@ -12,14 +12,13 @@ Open your browser and point to http://localhost:8081 or http://192.168.99.100:80
 1. In the left menu of Jenkins choose "Manage Jenkins" and then "Global Tool Configuration".
 2. In section "JDK" click on the button "Add JDK".
 3. Unselect "Install automatically".
-4. Write "Default" in the "Name" field.
+4. Write "default" in the "Name" field.
 5. Write "/docker-java-home" in the "JAVA_HOME" field.
-6. Click on the "Save" Button at the bottom of the page.
+6. Click on the "Apply" Button at the bottom of the page.
 
 ## Configure Maven
-1. In the left menu of Jenkins choose "Manage Jenkins" and then "Global Tool Configuration".
-2. In section "Maven" click on the button "Add Maven".
-3. Write "Default" in the "Name" field and leaf the rest as it is.
-4. Click on the "Save" Button at the bottom of the page.
+1. In section "Maven" click on the button "Add Maven".
+2. Write "Default" in the "Name" field and leaf the rest as it is.
+3. Click on the "Save" Button at the bottom of the page.
 
 Nest step [Configure SonarQube](Configure-SonarQube).
