@@ -4,11 +4,11 @@ node {
     stage('Preparation') {
         // Get the repository
         git 'https://github.com/sebivenlo/Jenkins-Workshop-PubExample.git'
-        mvnHome = tool 'Default'
+        mvnHome = tool 'default'
     }
     stage('Build') {
         withMaven(
-            maven: 'Default',
+            maven: 'default',
             mavenLocalRepo: '.repository') {
                 // Run the maven test
                 sh 'mvn test'
