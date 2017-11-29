@@ -15,7 +15,7 @@
 
 7. Cick on the "Advanced" button and for "POM" type "model/pom.xml". 
 8. Add a second build step with "Add build step" and select "Invoke top-level Maven targets" again.
-9. For "Maven Version" select "Default" from the dropdown menu again.
+9. For "Maven Version" select "default" from the dropdown menu again.
 10. In the inuput field "Goals" type "package".
 11. Cick on the "Advanced" button and for "POM" type "webshop/pom.xml".
 >Normally it is not neccessary to specify the POM location but in this example the POM files are not in the root directory of the repository.
@@ -27,6 +27,8 @@
 16. In the new window under "Containers" add authentification data for the container with a click on "Add" and select "Jenkins".
 17. In the popup window that oppens type in the field "Username" admin and in the field "Password" admin. Finally click the "Add" button and select your credentials.
 18. For "GlassFish home" type "http://glassfish:8080".
+>Here is also the docker network responsible for that URL.
+
 19. Click on "Advanced" and type "4848" for "GlassFish admin port" and "glassfish" for "GlassFish hostname".
 12. Click on the "Save" Button at the bottom of the page.                   
 

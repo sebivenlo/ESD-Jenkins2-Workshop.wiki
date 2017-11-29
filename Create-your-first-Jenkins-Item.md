@@ -1,6 +1,6 @@
 ## Creation of the item
 1. In the left menu of Jenkins choose "New Item".
-2. Choose a name for the new Item.
+2. Choose a name for the new Item like "PubExample".
 3. Choose "Freestyle project" as type.
 4. Click on the "OK" Button at the bottom of the page.
 
@@ -22,8 +22,8 @@
 ## Run the item
 1. In the left menu of Jenkins click on "Build Now".
 2. In the "Build History" on the bottom left of the page a new item should be visible now.
-3. When the dot do not falsh anymore and the color is blue, the item runs sucessfully.
-4. Now you can click on the item and you will be forwarded to the details of the build.
+3. When the dot do not falsh anymore and the color is blue, the item runs sucessfully. Otherwise it would be read
+4. Now you can click on the item and you will be forwarded to the details of the build. In the case the build was not successfull, please read the consol output to find the problem.
 5. Click on "Test Result".
 6. On this page you get additional information about all tests runned during the build.
 
@@ -31,7 +31,7 @@
 1. Go to http://localhost:9000 or http://192.168.99.100:9000 if you use Docker Toolbox.
 2. In the top menu bar on the right side click on "Log in".
 3. Log in as admin, if you created an admin user
-4. On the window you find in the center now a list item with the name similar to "Jenkins 2 Example". Click on it.
+4. On the window you find in the center now a list item with the name "Jenkins 2 Example". Click on it.
 5. Now you can look inside several aspects of the standard codequality defined by the default Java rules from SonarQube. By clicking on some aspects you get more information about the issue. Just take a look around.
 > Questions: Are all comments from SonarQube useful? Are there some rules you say "I would do tat different"?
 
