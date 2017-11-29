@@ -8,3 +8,5 @@ Here is an example scripted solution but try it yourself first.
 
 [Testing example](Pipeline-testing-example)
 
+If you want to read deeper in the topic of Jenkins and SonarQube have a look to the [links](Links).
+
