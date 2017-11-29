@@ -1,6 +1,7 @@
 Welcome to the Jenkins Workshop! 
 
 Please use the sidebar or the links at the bottom of each page to navitage trough the wiki.
+
 Some hints before starting the Workshop:
 1. Please shutdown the PostgreSQL service if it is running. It could get in conflict with the ports. After stopping the docker images you could restart your service.
 2. To use SonarQube you require at least 8 GB RAM. If you do not have that. You could skip the SonarQube parts and shoutdown the running Docker image after running the Docker-compose file.
